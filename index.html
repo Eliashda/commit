@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ECO: Last Signal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="fade"></div>
+
+<div id="game">
+  <h1>ECO: Last Signal</h1>
+  <p id="progress"></p>
+
+  <p id="storyText"></p>
+
+  <div id="scanner">
+    <label>Frequency</label>
+    <input type="range" min="0" max="100" value="0" id="frequency">
+    <div id="signalStrength">Signal: 0%</div>
+  </div>
+
+  <button id="scanBtn">Scan Signal</button>
+
+  <div id="choices" class="hidden">
+    <p>Signal detected. What will you do?</p>
+    <button onclick="makeChoice('save')">Save</button>
+    <button onclick="makeChoice('erase')">Erase</button>
+    <button onclick="makeChoice('transmit')">Transmit</button>
+  </div>
+</div>
+
+<audio id="staticSound" src="static.mp3"></audio>
+<audio id="signalSound" src="signal.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
